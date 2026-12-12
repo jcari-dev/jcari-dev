@@ -1,188 +1,97 @@
-<div align="center">
+<p align="center"><img src="assets/header.svg" width="100%" alt="Jorge Caridad"></p>
 
-# Hey, I'm Jorge 👋
+<h3 align="center">Full-stack software engineer · Python, Django, SQL and JavaScript</h3>
+<p align="center">Lowell, MA · open to remote · English and Spanish</p>
 
-### Software Engineer · Backend · Full Stack · Automation
+<p align="center">
+  <a href="https://www.linkedin.com/in/jorge-caridad"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="36"></a>
+</p>
 
-I like building practical software that removes friction, automates annoying work, and occasionally escapes the screen into actual hardware.
+I build practical software that removes friction and automates the annoying parts of work. Sometimes it escapes the screen into actual hardware.
 
-[![Blog](https://img.shields.io/badge/Tech%20Journal-Read-1f6feb?style=flat\&logo=read.cv)](https://www.jorges-tech-journal.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/jorge-caridad)
-![Location](https://img.shields.io/badge/Massachusetts-USA-2ea043?style=flat)
+- **1,000+ people** use [Easy Custom Autofill](https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm), my Chrome extension, rated 4.5 out of 5.
+- **207,000+ places** ship offline in [PyWorldAtlas](https://pypi.org/project/pyworldatlas/), my Python package, with 178 tests in CI.
+- **A 23-hour data job cut to under 2 hours** at Ambri, my last role.
 
-<img src="https://komarev.com/ghpvc/?username=jcari-dev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/jcari-dev?label=Followers&style=flat&logo=github" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/jcari-dev?affiliations=OWNER&label=Stars&style=flat&logo=github" alt="GitHub stars" />
+## 🚀 Projects
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/jcari-dev/pyworldatlas"><img src="assets/pyworldatlas.webp" alt="A 3D elevation map of Iceland with Reykjavík and the river Þjórsá labeled, and an elevation color scale" width="400"></a>
+<h3><a href="https://github.com/jcari-dev/pyworldatlas">PyWorldAtlas</a></h3>
+<p>Offline geography data for Python: 248 countries and territories and 207,000+ places, with no runtime dependencies.</p>
+<p><sub>Python · SQLite · PyPI</sub></p>
+<p><a href="https://github.com/jcari-dev/pyworldatlas">Source</a> · <a href="https://jcari-dev.github.io/pyworldatlas-documentation/">Docs</a> · <a href="https://pypi.org/project/pyworldatlas/">PyPI</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm"><img src="assets/autofill.webp" alt="Store screenshot: a right-click menu filling a message box, and a short name typed into a box turning into a full reply" width="400"></a>
+<h3><a href="https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm">Easy Custom Autofill</a></h3>
+<p>A Chrome extension that fills the text you keep retyping, from the right-click menu. Everything stays in your browser. 1,000+ users.</p>
+<p><sub>JavaScript · Chrome Extensions API</sub></p>
+<p><a href="https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm">Chrome Web Store</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/jcari-dev/display-hub-e-ink-display-dashboard"><img src="assets/display-hub.webp" alt="A small e-ink screen showing a traffic alert, the weather, a stock price and a news headline, with a ribbon cable on top" width="400"></a>
+<h3><a href="https://github.com/jcari-dev/display-hub-e-ink-display-dashboard">Display Hub</a></h3>
+<p>A Raspberry Pi e-ink dashboard for traffic, weather, stocks and news, laid out in a drag-and-drop React editor and installed with one command.</p>
+<p><sub>Python · Bottle · React · Docker · Nginx</sub></p>
+<p><a href="https://github.com/jcari-dev/display-hub-e-ink-display-dashboard">Source</a> · <a href="https://jcari-dev.github.io/display-hub-e-ink-display-dashboard-docs/docs/intro">Docs</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/jcari-dev/paper-file"><img src="assets/paper-file.webp" alt="A scanned A4 sheet: a few lines of text at the top, then a dense grid of black and white cells" width="400"></a>
+<h3><a href="https://github.com/jcari-dev/paper-file">Paper File</a></h3>
+<p>Prints a file on one sheet of paper and reads it back from a scan, with the decoder printed on the page itself.</p>
+<p><sub>JavaScript · no dependencies</sub></p>
+<p><a href="https://github.com/jcari-dev/paper-file">Source</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://coderefresh.dev"><img src="assets/code-refresh.webp" alt="Code Refresh Labs home page: practice lanes for strings, lists, math and code reading, and a button to start a warmup" width="400"></a>
+<h3><a href="https://coderefresh.dev">Code Refresh Labs</a></h3>
+<p>Short coding warmups in Python and JavaScript that run in the browser, with progress saved locally and no account.</p>
+<p><sub>React · TypeScript · Pyodide</sub></p>
+<p><a href="https://coderefresh.dev">Live</a> · <a href="https://github.com/jcari-dev/code-refresh">Source</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Earlier</h3>
+<p><a href="https://www.roleradar.net"><b>RoleRadar</b></a><br>A local-first desktop tool that searched official company job APIs. Archived.</p>
+<p><a href="https://github.com/jcari-dev/chess-react"><b>Online Chess Platform</b></a><br>Real-time multiplayer chess with Stockfish analysis. Retired.</p>
+</td>
+</tr>
+</table>
 
----
+## ♟️ Now building: Checkmate Claw
 
-## 👨‍💻 What I build
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/robot-dark.webp">
+  <img src="assets/robot-light.webp" alt="Render of Checkmate Claw: a black aluminum frame with belts along the top and a claw lowering onto a chess piece" width="100%">
+</picture>
 
-Most of my projects start with the same question:
+Two people play chess online, and a claw-machine robot will make each of their moves on a real board, on a livestream. No one touches the board.
 
-> **Can this be simpler?**
-
-I enjoy building backend systems, internal tools, automation, developer tools, and software that connects to real hardware.
-
-* 🐍 Python is usually my first choice for backend and tooling work
-* 🌐 I build full stack applications with React, TypeScript, Django, and Node.js
-* 🗄️ I work with relational databases, APIs, queues, caching, and background processing
-* 🐳 I deploy with Docker, Linux, Nginx, AWS, and GitHub Actions
-* 🔧 I occasionally disappear into 3D printing and hardware projects
-
----
+So far: an XY gantry instead of a robot arm, a servo-driven claw, a sensor board designed in KiCad with a magnet sensor under each square, an NFC reader in the claw to identify each piece, and a Python app that drives all four motors. The main program comes next. This one is very much an experiment, which is half the fun.
 
 ## 🧰 Toolbox
 
-<div align="center">
+**Languages**<br>
+<img src="assets/stack/python.svg" alt="Python" title="Python" height="30"> <img src="assets/stack/sql.svg" alt="SQL" title="SQL" height="30"> <img src="assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" height="30"> <img src="assets/stack/typescript.svg" alt="TypeScript" title="TypeScript" height="30">
 
-### Core
+**Backend and data**<br>
+<img src="assets/stack/django.svg" alt="Django" title="Django" height="30"> <img src="assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="30"> <img src="assets/stack/sqlite.svg" alt="SQLite" title="SQLite" height="30"> <img src="assets/stack/redis.svg" alt="Redis" title="Redis" height="30"> <img src="assets/stack/nodedotjs.svg" alt="Node.js" title="Node.js" height="30">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
+**Frontend**<br>
+<img src="assets/stack/react.svg" alt="React" title="React" height="30"> <img src="assets/stack/googlechrome.svg" alt="Chrome extensions" title="Chrome extensions" height="30">
 
-### Backend + Web
+**Ops and hardware**<br>
+<img src="assets/stack/docker.svg" alt="Docker" title="Docker" height="30"> <img src="assets/stack/linux.svg" alt="Linux" title="Linux" height="30"> <img src="assets/stack/nginx.svg" alt="Nginx" title="Nginx" height="30"> <img src="assets/stack/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" height="30"> <img src="assets/stack/raspberrypi.svg" alt="Raspberry Pi" title="Raspberry Pi" height="30">
 
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-
-### Data + Infrastructure
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge\&logo=redis\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge\&logo=linux\&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=githubactions\&logoColor=white)
-
-</div>
+**Learning**<br>
+<img src="assets/stack/openjdk.svg" alt="Java" title="Java" height="30"> <img src="assets/stack/springboot.svg" alt="Spring Boot" title="Spring Boot" height="30"> <img src="assets/stack/rust.svg" alt="Rust" title="Rust" height="30">
 
 ---
 
-# 🚀 Projects
-
-## 🧩 Easy Custom Autofill
-
-[![Chrome Web Store Users](https://img.shields.io/chrome-web-store/users/ilhgjljloaeeiognllkcpcfhiegoacfm?style=flat\&logo=googlechrome\&logoColor=white\&label=Chrome%20users)](https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm)
-
-A lightweight, privacy-focused browser extension for saving reusable text and quickly filling repetitive form fields.
-
-Built to reduce repetitive typing without requiring accounts, cloud storage, or a remote backend.
-
-**[Chrome Web Store](https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm)**
-
----
-
-## 🌎 PyWorldAtlas
-
-[![PyPI](https://img.shields.io/pypi/v/pyworldatlas?logo=pypi\&logoColor=white)](https://pypi.org/project/pyworldatlas/)
-[![Python](https://img.shields.io/pypi/pyversions/pyworldatlas?logo=python\&logoColor=white)](https://pypi.org/project/pyworldatlas/)
-
-An offline-first Python package for exploring countries, geography, cities, borders, distances, and other geographic data from a compact bundled SQLite database.
-
-Built around a simple API with no external service required at runtime.
-
-**[Source](https://github.com/jcari-dev/pyworldatlas)** · **[Documentation](https://jcari-dev.github.io/pyworldatlas-documentation/)** · **[PyPI](https://pypi.org/project/pyworldatlas/)**
-
----
-
-## 🧠 Code Refresh Labs
-
-A lightweight coding-practice platform built around short exercises instead of long problem-solving sessions.
-
-Designed for warming up before coding, rebuilding confidence after time away, or getting a few useful repetitions without turning practice into a grind.
-
-**React · TypeScript · Pyodide**
-
-**[Live](https://coderefresh.dev)** · **[Source](https://github.com/jcari-dev/code-refresh)**
-
----
-
-## 🖥️ Display Hub
-
-A modular Raspberry Pi E Ink dashboard that combines information from multiple services into a configurable physical display.
-
-Includes a web interface for arranging dashboard modules and an installation flow designed to make deploying the system to a Raspberry Pi straightforward.
-
-**Raspberry Pi · Python · React · APIs · Docker · Nginx**
-
-**[Source](https://github.com/jcari-dev/display-hub-e-ink-display-dashboard)** · **[Documentation](https://jcari-dev.github.io/display-hub-e-ink-display-dashboard-docs/docs/intro)**
-
----
-
-# 🔬 Currently Building
-
-## ♟️ Physical Chess Robot
-
-A physical chess and checkers system combining software, electronics, custom 3D-printed hardware, and robotic movement.
-
-The current prototype explores:
-
-* Servo-controlled physical movement
-* Custom 3D-printed game pieces and board hardware
-* Electronic piece identification
-* Physical move detection
-* Software-managed game state
-* Chess and checkers support
-
-This one is very much an experiment, which is half the fun.
-
----
-
-# 🌅 Sunsetted Projects
-
-Not everything needs to live forever.
-
-These are older projects that I shipped and learned from but no longer actively maintain.
-
-### 🎯 RoleRadar
-
-A local-first desktop job discovery and tracking tool that queried official company job APIs and organized results without requiring a hosted backend.
-
-**Status:** Archived
-
-**[Project](https://www.roleradar.net)**
-
-### ♟️ Online Chess Platform
-
-A full stack multiplayer chess application with real-time rooms, Stockfish integration, move analysis, authentication, and persistent game data.
-
-One of my earlier larger web applications and a great excuse to learn entirely too much about chess engines.
-
-**[Live](https://jorgeschess.app)** · **[Source](https://github.com/jcari-dev/chess-react)**
-
----
-
-# 📊 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=jcari-dev&show_icons=true&hide_title=true&rank_icon=github&include_all_commits=true&theme=transparent&hide_border=true" alt="Jorge's GitHub stats" />
-
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jcari-dev&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Jorge's most used languages" />
-
-</div>
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=jcari-dev&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Jorge's contribution activity graph" />
-
-</div>
-
----
-
-<div align="center">
-
-### ☕ Find me elsewhere
-
-[**Jorge's Tech Journal**](https://www.jorges-tech-journal.dev/) · [**LinkedIn**](https://www.linkedin.com/in/jorge-caridad)
-
-<sub>Probably writing Python, debugging something unnecessarily weird, or printing another prototype.</sub>
-
-</div>
+<p align="center"><sub>Probably writing Python, debugging something unnecessarily weird, or printing another prototype.</sub></p>
