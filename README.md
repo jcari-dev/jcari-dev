@@ -4,6 +4,7 @@
 <p align="center">Greater Boston · open to remote · English and Spanish</p>
 
 <p align="center">
+  <a href="https://jorgecaridad.dev"><img src="assets/btn-website.svg" alt="Website" height="36"></a>
   <a href="https://www.linkedin.com/in/jorge-caridad"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="36"></a>
 </p>
 
