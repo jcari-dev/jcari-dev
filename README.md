@@ -51,7 +51,7 @@ I build practical software that removes friction and automates the annoying part
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://coderefresh.dev"><img src="assets/code-refresh.webp" alt="Code Refresh Labs home page: practice lanes for strings, lists, math and code reading, and a button to start a warmup" width="400"></a>
+<a href="https://coderefresh.dev"><img src="assets/code-refresh.webp" alt="Code Refresh Labs home page: Five-minute coding warm-ups, a path of 14 steps from first steps to SQL, and a sample fix-the-bug card" width="400"></a>
 <h3><a href="https://coderefresh.dev">Code Refresh Labs</a></h3>
 <p>Short coding warmups in Python and JavaScript that run in the browser, with progress saved locally and no account.</p>
 <p><sub>React · TypeScript · Pyodide</sub></p>
