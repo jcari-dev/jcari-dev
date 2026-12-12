@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/header.svg" width="100%" alt="Jorge Caridad"></p>
 
 <h3 align="center">Full-stack software engineer · Python, Django, SQL and JavaScript</h3>
-<p align="center">Lowell, MA · open to remote · English and Spanish</p>
+<p align="center">Greater Boston · open to remote · English and Spanish</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jorge-caridad"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="36"></a>
