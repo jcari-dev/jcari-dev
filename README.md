@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/header.svg" width="100%" alt="Jorge Caridad"></p>
 
-<h3 align="center">Full-stack software engineer · Python, Django, SQL and JavaScript</h3>
+<h3 align="center">Full-stack software engineer · Python, TypeScript, Django and SQL</h3>
 <p align="center">Greater Boston · open to remote · English and Spanish</p>
 
 <p align="center">
@@ -84,7 +84,7 @@ So far: an XY gantry instead of a robot arm, a servo-driven claw, a sensor board
 ## 🧰 Toolbox
 
 **Languages**<br>
-<img src="assets/stack/python.svg" alt="Python" title="Python" height="30"> <img src="assets/stack/sql.svg" alt="SQL" title="SQL" height="30"> <img src="assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" height="30"> <img src="assets/stack/typescript.svg" alt="TypeScript" title="TypeScript" height="30">
+<img src="assets/stack/python.svg" alt="Python" title="Python" height="30"> <img src="assets/stack/sql.svg" alt="SQL" title="SQL" height="30"> <img src="assets/stack/typescript.svg" alt="TypeScript" title="TypeScript" height="30"> <img src="assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" height="30">
 
 **Backend and data**<br>
 <img src="assets/stack/django.svg" alt="Django" title="Django" height="30"> <img src="assets/stack/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="30"> <img src="assets/stack/sqlite.svg" alt="SQLite" title="SQLite" height="30"> <img src="assets/stack/redis.svg" alt="Redis" title="Redis" height="30"> <img src="assets/stack/nodedotjs.svg" alt="Node.js" title="Node.js" height="30">
