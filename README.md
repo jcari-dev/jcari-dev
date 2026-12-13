@@ -46,24 +46,28 @@ I build practical software that removes friction and automates the annoying part
 <h3><a href="https://github.com/jcari-dev/paper-file">Paper File</a></h3>
 <p>Prints a file on one sheet of paper and reads it back from a scan, with the decoder printed on the page itself.</p>
 <p><sub>JavaScript · no dependencies</sub></p>
-<p><a href="https://github.com/jcari-dev/paper-file">Source</a></p>
+<p><a href="https://jcari-dev.github.io/paper-file/">Live demo</a> · <a href="https://github.com/jcari-dev/paper-file">Source</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://coderefresh.dev"><img src="assets/code-refresh.webp" alt="Code Refresh Labs home page: Five-minute coding warm-ups, a path of 14 steps from first steps to SQL, and a sample fix-the-bug card" width="400"></a>
-<h3><a href="https://coderefresh.dev">Code Refresh Labs</a></h3>
-<p>Short coding warmups in Python and JavaScript that run in the browser, with progress saved locally and no account.</p>
-<p><sub>React · TypeScript · Pyodide</sub></p>
-<p><a href="https://coderefresh.dev">Live</a> · <a href="https://github.com/jcari-dev/code-refresh">Source</a></p>
+<a href="https://jcari-dev.github.io/cues-app/"><img src="assets/cues.webp" alt="Cues demo: on the left, the customer's closed tab; on the right, what support sees: the cancellation stopped after Submit" width="400"></a>
+<h3><a href="https://github.com/jcari-dev/cues-app">Cues</a></h3>
+<p>Shows support what a customer clicked and how the server answered, for complaints like “I cancelled, why was I charged?”</p>
+<p><sub>Java · Spring Boot · PostgreSQL · Docker</sub></p>
+<p><a href="https://jcari-dev.github.io/cues-app/">Live demo</a> · <a href="https://github.com/jcari-dev/cues-app">Source</a></p>
 </td>
 <td width="50%" valign="top">
-<h3>Earlier</h3>
-<p><a href="https://www.roleradar.net"><b>RoleRadar</b></a><br>A local-first desktop tool that searched official company job APIs. Archived.</p>
-<p><a href="https://github.com/jcari-dev/chess-react"><b>Online Chess Platform</b></a><br>Real-time multiplayer chess with Stockfish analysis. Retired.</p>
+<a href="https://coderefresh.dev"><img src="assets/code-refresh.webp" alt="Code Refresh Labs home page: Five-minute coding warm-ups, a path of 14 steps from first steps to SQL, and a sample fix-the-bug card" width="400"></a>
+<h3><a href="https://coderefresh.dev">Code Refresh Labs</a></h3>
+<p>Short coding warm-ups in Python, JavaScript, TypeScript and SQL that run in the browser, with progress saved locally and no account.</p>
+<p><sub>React · TypeScript · Pyodide</sub></p>
+<p><a href="https://coderefresh.dev">Live</a> · <a href="https://github.com/jcari-dev/code-refresh-labs">Source</a></p>
 </td>
 </tr>
 </table>
+
+**Earlier:** [RoleRadar](https://www.roleradar.net), a local-first desktop tool that searched official company job APIs (archived), and an [online chess platform](https://github.com/jcari-dev/chess-react) with real-time multiplayer and Stockfish analysis (retired).
 
 ## ♟️ Now building: Checkmate Claw
 
