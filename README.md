@@ -10,6 +10,7 @@
 
 I build practical software that removes friction and automates the annoying parts of work. Sometimes it escapes the screen into actual hardware.
 
+- **0 false blocks on 402,578** real YouTube chat messages from [CAST](https://github.com/jcari-dev/castmod), my chat-moderation check on npm.
 - **1,000+ people** use [Easy Custom Autofill](https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm), my Chrome extension, rated 4.5 out of 5.
 - **207,000+ places** ship offline in [PyWorldAtlas](https://pypi.org/project/pyworldatlas/), my Python package, with 178 tests in CI.
 - **A 23-hour data job cut to under 2 hours** at Ambri, my last role.
@@ -19,12 +20,21 @@ I build practical software that removes friction and automates the annoying part
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://jcari-dev.github.io/castmod/"><img src="assets/cast.webp" alt="CAST demo: a live chat on the left; on the right, what CAST sees: insults and a scam link removed, a fake staff login request sent to the AI, and 98.1% of messages decided with no AI call" width="400"></a>
+<h3><a href="https://github.com/jcari-dev/castmod">CAST</a></h3>
+<p>The cheap check before your AI and your moderators: it settles the obvious chat messages in about a microsecond, right where your app runs, and passes only the hard cases on.</p>
+<p><sub>TypeScript · Node.js · npm</sub></p>
+<p><a href="https://jcari-dev.github.io/castmod/">Live demo</a> · <a href="https://github.com/jcari-dev/castmod">Source</a> · <a href="https://www.npmjs.com/package/castmod">npm</a></p>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/jcari-dev/pyworldatlas"><img src="assets/pyworldatlas.webp" alt="A 3D elevation map of Iceland with Reykjavík and the river Þjórsá labeled, and an elevation color scale" width="400"></a>
 <h3><a href="https://github.com/jcari-dev/pyworldatlas">PyWorldAtlas</a></h3>
 <p>Offline geography data for Python: 248 countries and territories and 207,000+ places, with no runtime dependencies.</p>
 <p><sub>Python · SQLite · PyPI</sub></p>
 <p><a href="https://github.com/jcari-dev/pyworldatlas">Source</a> · <a href="https://jcari-dev.github.io/pyworldatlas-documentation/">Docs</a> · <a href="https://pypi.org/project/pyworldatlas/">PyPI</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm"><img src="assets/autofill.webp" alt="Store screenshot: a right-click menu filling a message box, and a short name typed into a box turning into a full reply" width="400"></a>
 <h3><a href="https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm">Easy Custom Autofill</a></h3>
@@ -32,8 +42,6 @@ I build practical software that removes friction and automates the annoying part
 <p><sub>JavaScript · Chrome Extensions API</sub></p>
 <p><a href="https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm">Chrome Web Store</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jcari-dev/display-hub-e-ink-display-dashboard"><img src="assets/display-hub.webp" alt="A small e-ink screen showing a traffic alert, the weather, a stock price and a news headline, with a ribbon cable on top" width="400"></a>
 <h3><a href="https://github.com/jcari-dev/display-hub-e-ink-display-dashboard">Display Hub</a></h3>
@@ -41,21 +49,14 @@ I build practical software that removes friction and automates the annoying part
 <p><sub>Python · Bottle · React · Docker · Nginx</sub></p>
 <p><a href="https://github.com/jcari-dev/display-hub-e-ink-display-dashboard">Source</a> · <a href="https://jcari-dev.github.io/display-hub-e-ink-display-dashboard-docs/docs/intro">Docs</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/jcari-dev/paper-file"><img src="assets/paper-file.webp" alt="A scanned A4 sheet: a few lines of text at the top, then a dense grid of black and white cells" width="400"></a>
 <h3><a href="https://github.com/jcari-dev/paper-file">Paper File</a></h3>
 <p>Prints a file on one sheet of paper and reads it back from a scan, with the decoder printed on the page itself.</p>
 <p><sub>JavaScript · no dependencies</sub></p>
 <p><a href="https://jcari-dev.github.io/paper-file/">Live demo</a> · <a href="https://github.com/jcari-dev/paper-file">Source</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://jcari-dev.github.io/cues-app/"><img src="assets/cues.webp" alt="Cues demo: on the left, the customer's closed tab; on the right, what support sees: the cancellation stopped after Submit" width="400"></a>
-<h3><a href="https://github.com/jcari-dev/cues-app">Cues</a></h3>
-<p>Shows support what a customer clicked and how the server answered, for complaints like “I cancelled, why was I charged?”</p>
-<p><sub>Java · Spring Boot · PostgreSQL · Docker</sub></p>
-<p><a href="https://jcari-dev.github.io/cues-app/">Live demo</a> · <a href="https://github.com/jcari-dev/cues-app">Source</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://coderefresh.dev"><img src="assets/code-refresh.webp" alt="Code Refresh Labs home page: Five-minute coding warm-ups, a path of 14 steps from first steps to SQL, and a sample fix-the-bug card" width="400"></a>
@@ -67,7 +68,7 @@ I build practical software that removes friction and automates the annoying part
 </tr>
 </table>
 
-**Earlier:** [RoleRadar](https://www.roleradar.net), a local-first desktop tool that searched official company job APIs (archived), and an [online chess platform](https://github.com/jcari-dev/chess-react) with real-time multiplayer and Stockfish analysis (retired).
+**Also:** [RoleRadar](https://www.roleradar.net), a local-first desktop tool that searched official company job APIs (archived); an [online chess platform](https://github.com/jcari-dev/chess-react) with real-time multiplayer and Stockfish analysis (retired); and [Cues](https://github.com/jcari-dev/cues-app), a Spring Boot service that shows support what a customer clicked.
 
 ## ♟️ Now building: Checkmate Claw
 
