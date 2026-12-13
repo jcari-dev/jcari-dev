@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/header.svg" width="100%" alt="Jorge Caridad"></p>
 
-<h3 align="center">Full-stack software engineer · Python, TypeScript, Django and SQL</h3>
+<h3 align="center">Full-stack software engineer · Python, TypeScript, JavaScript, Django and SQL</h3>
 <p align="center">Greater Boston · open to remote · English and Spanish</p>
 
 <p align="center">
