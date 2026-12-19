@@ -10,7 +10,7 @@
 
 I build practical software that removes friction and automates the annoying parts of work. Sometimes it escapes the screen into actual hardware.
 
-- **0 false blocks on 402,578** real YouTube chat messages from [CAST](https://github.com/jcari-dev/castmod), my chat-moderation check on npm.
+- **0 false blocks on 402,578** real YouTube chat messages from [castmod](https://github.com/jcari-dev/castmod), my chat-moderation check on npm.
 - **1,000+ people** use [Easy Custom Autofill](https://chromewebstore.google.com/detail/easy-custom-autofill/ilhgjljloaeeiognllkcpcfhiegoacfm), my Chrome extension, rated 4.5 out of 5.
 - **207,000+ places** ship offline in [PyWorldAtlas](https://pypi.org/project/pyworldatlas/), my Python package, with 178 tests in CI.
 - **A 23-hour data job cut to under 2 hours** at Ambri, my last role.
@@ -20,8 +20,8 @@ I build practical software that removes friction and automates the annoying part
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://jcari-dev.github.io/castmod/"><img src="assets/cast.webp" alt="CAST demo: a live chat on the left; on the right, what CAST sees: insults and a scam link removed, a fake staff login request sent to the AI, and 98.1% of messages decided with no AI call" width="400"></a>
-<h3><a href="https://github.com/jcari-dev/castmod">Chat Analysis &amp; Safety Triage (CAST)</a></h3>
+<a href="https://jcari-dev.github.io/castmod/"><img src="assets/castmod.webp" alt="castmod demo: a live chat on the left; on the right, what castmod sees: insults and a scam link removed, a “verify your account” message sent to the AI, and 99.3% of messages decided with no AI call" width="400"></a>
+<h3><a href="https://github.com/jcari-dev/castmod">castmod (Chat Analysis &amp; Safety Triage)</a></h3>
 <p>The cheap check before your AI and your moderators: it settles the obvious chat messages in about a microsecond, right where your app runs, and passes only the hard cases on.</p>
 <p><sub>TypeScript · Node.js · npm</sub></p>
 <p><a href="https://jcari-dev.github.io/castmod/">Live demo</a> · <a href="https://github.com/jcari-dev/castmod">Source</a> · <a href="https://www.npmjs.com/package/castmod">npm</a></p>
